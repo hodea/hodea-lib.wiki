@@ -1,4 +1,4 @@
 
-[[GCC ARM Cross Compiler | gcc-arm-none-eabi]]
+[[GNU Arm Embedded Toolchain | gcc-arm-none-eabi]]
 
 
