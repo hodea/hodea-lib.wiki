@@ -1,4 +1,4 @@
 
-[[GNU Arm Embedded Toolchain | gcc-arm-none-eabi]]
+[[GNU Arm Embedded Toolchain | GNU Arm Embedded Toolchain]]
 
 
