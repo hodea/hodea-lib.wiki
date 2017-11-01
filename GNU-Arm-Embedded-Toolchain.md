@@ -36,7 +36,7 @@ We decided to recompile the compiler toolchain, with exceptions enabled for libs
 1. Download the source from [arm Developer](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads)
 2. Remove -fno-exceptions from Task III-5 (gcc-size-libstdcxx) within build-toolchain.sh
 3. Follow the instructions in How-to-build-toolchain.pdf shipped with the source code to rebuild the toolchain.
-   - Note: Take special on the install dependencies, otherwise the build will fail somewhere (probably after some hours)
+   - Note: Take special on the install dependencies, otherwise the build will fail with strange error messages after compiling for hours.
 
 ### Note for Windows users
 
