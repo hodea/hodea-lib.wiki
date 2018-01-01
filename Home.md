@@ -1,7 +1,6 @@
 Welcome to the hodea-lib development wiki!
 
-# Content
+This wiki covers the following topics:
 
-[[Compiler Toolchains | Compiler Toolchain Index]]
-
-[[Other Tools | Other Tools]]
+- [[Compiler Toolchains | Compiler Toolchain Index]]
+- [[Other Tools | Other Tools]]
